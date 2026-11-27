@@ -2,7 +2,7 @@ name: GHCT Scraper Live alle 24
 
 on:
   schedule:
-    # Esegue ogni giorno alle 23:00 UTC (corrispondenti alle 24:00 / 00:00 ora italiana)
+    # Esegue ogni giorno alle 23:00 UTC (00:00 ora italiana)
     - cron: '0 23 * * *'
   workflow_dispatch:
 
@@ -24,21 +24,21 @@ jobs:
 
       - name: Installa Playwright e dipendenze
         run: |
-          pip install playwright pytz deep-translator
+          pip install -r requirements.txt
           playwright install chromium
           playwright install-deps chromium
 
       - name: Esegui lo scraper dai 10 URL
         run: python src/scraper.py
 
-      - name: Salva dati.json nel repository GitHub
+      - name: Salva file JSON nel repository GitHub
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GHCT Scraper Bot"
-          git add dati.json
+          git add data/*.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "Scraping live $(date +'%d/%m/%Y %H:%M')" && git push)
 
-      - name: Carica dati.json su IONOS via SFTP
+      - name: Carica file JSON su IONOS via SFTP
         env:
           SFTP_HOST: ${{ secrets.FTP_SERVER }}
           SFTP_USER: ${{ secrets.FTP_USERNAME }}
@@ -51,6 +51,6 @@ jobs:
           set ssl:verify-certificate no
           mkdir -p /clickandbuilds/GHCT/wp-content/uploads/ghct-data
           cd /clickandbuilds/GHCT/wp-content/uploads/ghct-data
-          put dati.json
+          mput data/*.json
           bye
           EOF
