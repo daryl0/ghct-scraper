@@ -29,7 +29,7 @@ jobs:
           playwright install-deps chromium
 
       - name: Esegui lo scraper dai 10 URL
-        run: python scraper.py
+        run: python src/scraper.py
 
       - name: Salva dati.json nel repository GitHub
         run: |
