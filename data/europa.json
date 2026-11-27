@@ -1,1 +1,1932 @@
-
+{
+  "continente": "europa",
+  "ultimo_aggiornamento": "2026-11-27T21:20:17Z",
+  "totale_provider": 10,
+  "provider": [
+    {
+      "id": "ionos",
+      "nome": "IONOS",
+      "url_piani": "https://ionos.it",
+      "piani": [
+        {
+          "provider": "IONOS",
+          "continente": "Europa",
+          "link_piani": "https://ionos.it",
+          "privacy_policy": "https://ionos.it",
+          "protezione_dati": "https://ionos.it",
+          "condizioni_generali": "https://ionos.it",
+          "piano": "Standard",
+          "costo": {
+            "offerta": 25.0,
+            "durata_offerta": "6 mesi",
+            "regime": 5.0,
+            "fatturazione": "Mensile",
+            "obbligo": "Annuale"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "SiteAnalytics incluso"
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Omaggio per un anno",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "Intelligente",
+            "cdn": "incluso",
+            "banda": "illimitata",
+            "spazio_gb": 100,
+            "supporto": "NVMe SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (200 SFTP)",
+            "web_server": "n.d.",
+            "hardware_enterprise": "incluso"
+          },
+          "database": {
+            "numero": "10",
+            "rdbms": "MariaDB",
+            "spazio_gb": "2 GB ciascuno",
+            "supporto": "SSD",
+            "versione": "n.d.",
+            "backup": "Giornalieri"
+          },
+          "servizi_server": {
+            "php": "8.4, 8.5, 8.6 (Extended Support 5.6+)",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "incluso",
+            "python": "incluso",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "10",
+            "redirect_sottodomini": "5.000 sottodomini",
+            "whois_privacy": "n.d.",
+            "file_manager": "Webspace File Manager"
+          },
+          "sicurezza": {
+            "ssl": "1 DV Wildcard",
+            "http2_3": "HTTP/2 attivo",
+            "certificazioni": "ISO 27001 / Tier IV",
+            "disaster_recovery": "Georidondanza su 2 data center",
+            "isolamento": "Hosting containerizzato",
+            "waf": "n.d.",
+            "cms_patching": "n.d.",
+            "antimalware": "Basic",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "incluso",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Giornalieri automatici"
+          },
+          "assistenza": {
+            "telefono": "Assistenza gratuita 24/7 (800 829 691)",
+            "email": "Assistenza gratuita 24/7",
+            "ticket": "Live chat e supporto 24/7",
+            "guide": "Centro assistenza online"
+          },
+          "extra": "Consulente personale dedicato, Data center europei conformi GDPR, Uptime 99,99%"
+        },
+        {
+          "provider": "IONOS",
+          "continente": "Europa",
+          "link_piani": "https://ionos.it",
+          "privacy_policy": "https://ionos.it",
+          "protezione_dati": "https://ionos.it",
+          "condizioni_generali": "https://ionos.it",
+          "piano": "Plus",
+          "costo": {
+            "offerta": 0.0,
+            "durata_offerta": "12 mesi",
+            "regime": 9.0,
+            "fatturazione": "Mensile",
+            "obbligo": "Annuale"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "SiteAnalytics incluso"
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Omaggio per un anno",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "Intelligente",
+            "cdn": "incluso",
+            "banda": "illimitata",
+            "spazio_gb": 200,
+            "supporto": "NVMe SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (200 SFTP)",
+            "web_server": "n.d.",
+            "hardware_enterprise": "incluso"
+          },
+          "database": {
+            "numero": "100",
+            "rdbms": "MariaDB",
+            "spazio_gb": "2 GB ciascuno",
+            "supporto": "SSD",
+            "versione": "n.d.",
+            "backup": "Giornalieri"
+          },
+          "servizi_server": {
+            "php": "8.4, 8.5, 8.6 (Extended Support 5.6+)",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "incluso",
+            "python": "incluso",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "25",
+            "redirect_sottodomini": "5.000 sottodomini",
+            "whois_privacy": "n.d.",
+            "file_manager": "Webspace File Manager"
+          },
+          "sicurezza": {
+            "ssl": "1 DV Wildcard",
+            "http2_3": "HTTP/2 attivo",
+            "certificazioni": "ISO 27001 / Tier IV",
+            "disaster_recovery": "Georidondanza su 2 data center",
+            "isolamento": "Hosting containerizzato",
+            "waf": "n.d.",
+            "cms_patching": "n.d.",
+            "antimalware": "Basic",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "incluso",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Giornalieri automatici"
+          },
+          "assistenza": {
+            "telefono": "Assistenza gratuita 24/7 (800 829 691)",
+            "email": "Assistenza gratuita 24/7",
+            "ticket": "Live chat e supporto 24/7",
+            "guide": "Centro assistenza online"
+          },
+          "extra": "Consulente personale dedicato, Data center europei conformi GDPR, Uptime 99,99%"
+        },
+        {
+          "provider": "IONOS",
+          "continente": "Europa",
+          "link_piani": "https://ionos.it",
+          "privacy_policy": "https://ionos.it",
+          "protezione_dati": "https://ionos.it",
+          "condizioni_generali": "https://ionos.it",
+          "piano": "Premium",
+          "costo": {
+            "offerta": 6.0,
+            "durata_offerta": "6 mesi",
+            "regime": 12.0,
+            "fatturazione": "Mensile",
+            "obbligo": "Annuale"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "SiteAnalytics incluso"
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Omaggio per un anno",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "Intelligente",
+            "cdn": "incluso",
+            "banda": "illimitata",
+            "spazio_gb": 350,
+            "supporto": "NVMe SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (200 SFTP)",
+            "web_server": "n.d.",
+            "hardware_enterprise": "incluso"
+          },
+          "database": {
+            "numero": "250",
+            "rdbms": "MariaDB",
+            "spazio_gb": "2 GB ciascuno",
+            "supporto": "SSD",
+            "versione": "n.d.",
+            "backup": "Giornalieri"
+          },
+          "servizi_server": {
+            "php": "8.4, 8.5, 8.6 (Extended Support 5.6+)",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "incluso",
+            "python": "incluso",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "50",
+            "redirect_sottodomini": "5.000 sottodomini",
+            "whois_privacy": "n.d.",
+            "file_manager": "Webspace File Manager"
+          },
+          "sicurezza": {
+            "ssl": "1 DV Wildcard",
+            "http2_3": "HTTP/2 attivo",
+            "certificazioni": "ISO 27001 / Tier IV",
+            "disaster_recovery": "Georidondanza su 2 data center",
+            "isolamento": "Hosting containerizzato",
+            "waf": "n.d.",
+            "cms_patching": "n.d.",
+            "antimalware": "Basic",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "incluso",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Giornalieri automatici"
+          },
+          "assistenza": {
+            "telefono": "Assistenza gratuita 24/7 (800 829 691)",
+            "email": "Assistenza gratuita 24/7",
+            "ticket": "Live chat e supporto 24/7",
+            "guide": "Centro assistenza online"
+          },
+          "extra": "Consulente personale dedicato, Data center europei conformi GDPR, Uptime 99,99%"
+        },
+        {
+          "provider": "IONOS",
+          "continente": "Europa",
+          "link_piani": "https://ionos.it",
+          "privacy_policy": "https://ionos.it",
+          "protezione_dati": "https://ionos.it",
+          "condizioni_generali": "https://ionos.it",
+          "piano": "Ultimate",
+          "costo": {
+            "offerta": 7.0,
+            "durata_offerta": "6 mesi",
+            "regime": 18.0,
+            "fatturazione": "Mensile",
+            "obbligo": "Annuale"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "SiteAnalytics incluso"
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Omaggio per un anno",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "Intelligente",
+            "cdn": "incluso",
+            "banda": "illimitata",
+            "spazio_gb": 500,
+            "supporto": "NVMe SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (200 SFTP)",
+            "web_server": "n.d.",
+            "hardware_enterprise": "incluso"
+          },
+          "database": {
+            "numero": "500",
+            "rdbms": "MariaDB",
+            "spazio_gb": "2 GB ciascuno",
+            "supporto": "SSD",
+            "versione": "n.d.",
+            "backup": "Giornalieri"
+          },
+          "servizi_server": {
+            "php": "8.4, 8.5, 8.6 (Extended Support 5.6+)",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "incluso",
+            "python": "incluso",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "100",
+            "redirect_sottodomini": "5.000 sottodomini",
+            "whois_privacy": "n.d.",
+            "file_manager": "Webspace File Manager"
+          },
+          "sicurezza": {
+            "ssl": "Unlimited Wildcard",
+            "http2_3": "HTTP/2 attivo",
+            "certificazioni": "ISO 27001 / Tier IV",
+            "disaster_recovery": "Georidondanza su 2 data center",
+            "isolamento": "Hosting containerizzato",
+            "waf": "n.d.",
+            "cms_patching": "n.d.",
+            "antimalware": "Advanced con rimozione automatica",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "incluso",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Giornalieri automatici"
+          },
+          "assistenza": {
+            "telefono": "Assistenza gratuita 24/7 (800 829 691)",
+            "email": "Assistenza gratuita 24/7",
+            "ticket": "Live chat e supporto 24/7",
+            "guide": "Centro assistenza online"
+          },
+          "extra": "Consulente personale dedicato, Data center europei conformi GDPR, Uptime 99,99%"
+        }
+      ]
+    },
+    {
+      "id": "hostinger",
+      "nome": "Hostinger",
+      "url_piani": "https://hostinger.com",
+      "piani": [
+        {
+          "provider": "Hostinger",
+          "continente": "Europa",
+          "link_piani": "https://hostinger.com",
+          "privacy_policy": "https://hostinger.it",
+          "protezione_dati": "https://hostinger.it",
+          "condizioni_generali": "https://hostinger.it",
+          "piano": "Premium",
+          "costo": {
+            "offerta": 1.99,
+            "durata_offerta": "48 mesi",
+            "regime": 12.99,
+            "fatturazione": "Anticipata (12/24/48 mesi)",
+            "obbligo": "Annuale / Pluriennale"
+          },
+          "siti_web": {
+            "numero": "5",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Gratis per 1 anno",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "LiteSpeed Cache",
+            "cdn": "inclusa",
+            "banda": "n.d.",
+            "spazio_gb": 20,
+            "supporto": "SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (illimitati)",
+            "web_server": "LiteSpeed",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "10",
+            "rdbms": "MySQL",
+            "spazio_gb": "3",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "n.d."
+          },
+          "servizi_server": {
+            "php": "Più versioni PHP",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso (illimitati)",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "incluso",
+            "file_manager": "hPanel"
+          },
+          "sicurezza": {
+            "ssl": "Gratuito illimitato",
+            "http2_3": "n.d.",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "n.d.",
+            "isolamento": "n.d.",
+            "waf": "incluso",
+            "cms_patching": "n.d.",
+            "antimalware": "Scanner malware incluso",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso",
+            "antiddos": "Protezione DDoS standard",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Settimanali"
+          },
+          "assistenza": {
+            "telefono": "n.d.",
+            "email": "incluso",
+            "ticket": "Chat 24/7",
+            "guide": "Knowledge base e Academy"
+          },
+          "extra": "AI Builder, Data center globali, Garanzia rimborso 30 giorni"
+        },
+        {
+          "provider": "Hostinger",
+          "continente": "Europa",
+          "link_piani": "https://hostinger.com",
+          "privacy_policy": "https://hostinger.it",
+          "protezione_dati": "https://hostinger.it",
+          "condizioni_generali": "https://hostinger.it",
+          "piano": "Unlimited",
+          "costo": {
+            "offerta": 2.79,
+            "durata_offerta": "48 mesi",
+            "regime": 18.99,
+            "fatturazione": "Anticipata (12/24/48 mesi)",
+            "obbligo": "Annuale / Pluriennale"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Gratis per 1 anno",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "LiteSpeed Cache",
+            "cdn": "inclusa",
+            "banda": "n.d.",
+            "spazio_gb": 50,
+            "supporto": "NVMe SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (illimitati)",
+            "web_server": "LiteSpeed",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "150",
+            "rdbms": "MySQL",
+            "spazio_gb": "3",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "n.d."
+          },
+          "servizi_server": {
+            "php": "Più versioni PHP",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso (illimitati)",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "incluso",
+            "file_manager": "hPanel"
+          },
+          "sicurezza": {
+            "ssl": "Gratuito illimitato",
+            "http2_3": "n.d.",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "n.d.",
+            "isolamento": "n.d.",
+            "waf": "incluso",
+            "cms_patching": "n.d.",
+            "antimalware": "Scanner malware incluso",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso",
+            "antiddos": "Protezione DDoS standard",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Giornalieri"
+          },
+          "assistenza": {
+            "telefono": "n.d.",
+            "email": "incluso",
+            "ticket": "Chat 24/7",
+            "guide": "Knowledge base e Academy"
+          },
+          "extra": "AI Builder, Data center globali, Garanzia rimborso 30 giorni"
+        },
+        {
+          "provider": "Hostinger",
+          "continente": "Europa",
+          "link_piani": "https://hostinger.com",
+          "privacy_policy": "https://hostinger.it",
+          "protezione_dati": "https://hostinger.it",
+          "condizioni_generali": "https://hostinger.it",
+          "piano": "Cloud Startup",
+          "costo": {
+            "offerta": 7.99,
+            "durata_offerta": "48 mesi",
+            "regime": 25.99,
+            "fatturazione": "Anticipata (12/24/48 mesi)",
+            "obbligo": "Annuale / Pluriennale"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Gratis per 1 anno",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "LiteSpeed Cache",
+            "cdn": "inclusa",
+            "banda": "n.d.",
+            "spazio_gb": 100,
+            "supporto": "NVMe SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (illimitati)",
+            "web_server": "LiteSpeed",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "300",
+            "rdbms": "MySQL",
+            "spazio_gb": "6",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "n.d."
+          },
+          "servizi_server": {
+            "php": "Più versioni PHP",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso (illimitati)",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "incluso",
+            "file_manager": "hPanel"
+          },
+          "sicurezza": {
+            "ssl": "Gratuito illimitato",
+            "http2_3": "n.d.",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "n.d.",
+            "isolamento": "n.d.",
+            "waf": "incluso",
+            "cms_patching": "n.d.",
+            "antimalware": "Scanner malware incluso",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso",
+            "antiddos": "Protezione DDoS standard",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Giornalieri e su richiesta"
+          },
+          "assistenza": {
+            "telefono": "n.d.",
+            "email": "incluso",
+            "ticket": "Chat 24/7",
+            "guide": "Knowledge base e Academy"
+          },
+          "extra": "AI Builder, Data center globali, Garanzia rimborso 30 giorni"
+        }
+      ]
+    },
+    {
+      "id": "aruba",
+      "nome": "Aruba",
+      "url_piani": "https://aruba.it",
+      "piani": null
+    },
+    {
+      "id": "siteground",
+      "nome": "SiteGround",
+      "url_piani": "https://siteground.com",
+      "piani": [
+        {
+          "provider": "SiteGround",
+          "continente": "Europa",
+          "link_piani": "https://siteground.com",
+          "privacy_policy": "https://siteground.com",
+          "protezione_dati": "https://siteground.com",
+          "condizioni_generali": "https://siteground.com",
+          "piano": "StartUp",
+          "costo": {
+            "offerta": 1.99,
+            "durata_offerta": "12 mesi",
+            "regime": 15.99,
+            "fatturazione": "Annuale",
+            "obbligo": "12 mesi"
+          },
+          "siti_web": {
+            "numero": "1",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Gratuito per il primo anno",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "SuperCacher multilivello (NGINX + Memcached)",
+            "cdn": "CDN integrata gratuita (170+ località)",
+            "banda": "n.d.",
+            "spazio_gb": 10,
+            "supporto": "SSD (Infrastruttura Google Cloud)",
+            "traffico": "illimitato",
+            "ftp": "incluso",
+            "web_server": "NGINX",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "illimitati",
+            "rdbms": "MySQL ottimizzato",
+            "spazio_gb": "n.d.",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Giornalieri geodistribuiti (30 giorni)"
+          },
+          "servizi_server": {
+            "php": "PHP ultraveloce gestito",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "n.d.",
+            "file_manager": "Site Tools"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito (Wildcard su DNS SG)",
+            "http2_3": "n.d.",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "Backup distribuiti in più località",
+            "isolamento": "Container di account isolati",
+            "waf": "Firewall intelligente aggiornato giornalmente",
+            "cms_patching": "Aggiornamenti automatici gestiti",
+            "antimalware": "Scansione giornaliera e rimozione gratuita",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "Protezione DDoS sempre attiva",
+            "blocco_bot_ai": "Protezione anti-bot basata su IA",
+            "backup": "Giornalieri automatici (fino a 30 giorni)"
+          },
+          "assistenza": {
+            "telefono": "n.d.",
+            "email": "incluso",
+            "ticket": "Chat dal vivo e ticket 24/7",
+            "guide": "Knowledge Base (1.800+ risorse)"
+          },
+          "extra": "Google Cloud Platform, Uptime 99,9%, Migrazione gratuita. Circa 10.000 visite/mese, 1 app Node.js"
+        },
+        {
+          "provider": "SiteGround",
+          "continente": "Europa",
+          "link_piani": "https://siteground.com",
+          "privacy_policy": "https://siteground.com",
+          "protezione_dati": "https://siteground.com",
+          "condizioni_generali": "https://siteground.com",
+          "piano": "GrowBig",
+          "costo": {
+            "offerta": 3.99,
+            "durata_offerta": "12 mesi",
+            "regime": 27.99,
+            "fatturazione": "Annuale",
+            "obbligo": "12 mesi"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Gratuito per il primo anno",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "SuperCacher multilivello (NGINX + Memcached)",
+            "cdn": "CDN integrata gratuita (170+ località)",
+            "banda": "n.d.",
+            "spazio_gb": 50,
+            "supporto": "SSD (Infrastruttura Google Cloud)",
+            "traffico": "illimitato",
+            "ftp": "incluso",
+            "web_server": "NGINX",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "illimitati",
+            "rdbms": "MySQL ottimizzato",
+            "spazio_gb": "n.d.",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Giornalieri geodistribuiti (30 giorni)"
+          },
+          "servizi_server": {
+            "php": "PHP ultraveloce gestito",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "n.d.",
+            "file_manager": "Site Tools"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito (Wildcard su DNS SG)",
+            "http2_3": "n.d.",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "Backup distribuiti in più località",
+            "isolamento": "Container di account isolati",
+            "waf": "Firewall intelligente aggiornato giornalmente",
+            "cms_patching": "Aggiornamenti automatici gestiti",
+            "antimalware": "Scansione giornaliera e rimozione gratuita",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "Protezione DDoS sempre attiva",
+            "blocco_bot_ai": "Protezione anti-bot basata su IA",
+            "backup": "Giornalieri automatici (fino a 30 giorni)"
+          },
+          "assistenza": {
+            "telefono": "n.d.",
+            "email": "incluso",
+            "ticket": "Chat dal vivo e ticket 24/7",
+            "guide": "Knowledge Base (1.800+ risorse)"
+          },
+          "extra": "Google Cloud Platform, Uptime 99,9%, Migrazione gratuita. Circa 100.000 visite/mese, Staging, Backup on-demand, PHP +30% veloce"
+        },
+        {
+          "provider": "SiteGround",
+          "continente": "Europa",
+          "link_piani": "https://siteground.com",
+          "privacy_policy": "https://siteground.com",
+          "protezione_dati": "https://siteground.com",
+          "condizioni_generali": "https://siteground.com",
+          "piano": "GoGeek",
+          "costo": {
+            "offerta": 5.99,
+            "durata_offerta": "12 mesi",
+            "regime": 39.99,
+            "fatturazione": "Annuale",
+            "obbligo": "12 mesi"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Gratuito per il primo anno",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "SuperCacher multilivello (NGINX + Memcached)",
+            "cdn": "CDN integrata gratuita (170+ località)",
+            "banda": "n.d.",
+            "spazio_gb": 100,
+            "supporto": "SSD (Infrastruttura Google Cloud)",
+            "traffico": "illimitato",
+            "ftp": "incluso",
+            "web_server": "NGINX",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "illimitati",
+            "rdbms": "MySQL ottimizzato",
+            "spazio_gb": "n.d.",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Giornalieri geodistribuiti (30 giorni)"
+          },
+          "servizi_server": {
+            "php": "PHP ultraveloce gestito",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "n.d.",
+            "file_manager": "Site Tools"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito (Wildcard su DNS SG)",
+            "http2_3": "n.d.",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "Backup distribuiti in più località",
+            "isolamento": "Container di account isolati",
+            "waf": "Firewall intelligente aggiornato giornalmente",
+            "cms_patching": "Aggiornamenti automatici gestiti",
+            "antimalware": "Scansione giornaliera e rimozione gratuita",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "Protezione DDoS sempre attiva",
+            "blocco_bot_ai": "Protezione anti-bot basata su IA",
+            "backup": "Giornalieri automatici (fino a 30 giorni)"
+          },
+          "assistenza": {
+            "telefono": "n.d.",
+            "email": "incluso",
+            "ticket": "Chat dal vivo e ticket 24/7",
+            "guide": "Knowledge Base (1.800+ risorse)"
+          },
+          "extra": "Google Cloud Platform, Uptime 99,9%, Migrazione gratuita. Circa 400.000 visite/mese, Staging + Git, DNS privata, White Label"
+        }
+      ]
+    },
+    {
+      "id": "hetzner",
+      "nome": "Hetzner",
+      "url_piani": "https://hetzner.com",
+      "piani": []
+    },
+    {
+      "id": "ovhcloud",
+      "nome": "OVHcloud",
+      "url_piani": "https://ovhcloud.com",
+      "piani": [
+        {
+          "provider": "OVHcloud",
+          "continente": "Europa",
+          "link_piani": "https://ovhcloud.com",
+          "privacy_policy": "https://ovhcloud.com",
+          "protezione_dati": "https://ovhcloud.com",
+          "condizioni_generali": "https://ovhcloud.com",
+          "piano": "Starter",
+          "costo": {
+            "offerta": 1.59,
+            "durata_offerta": "12 mesi",
+            "regime": 2.59,
+            "fatturazione": "Annuale / Pluriennale",
+            "obbligo": "Annuale"
+          },
+          "siti_web": {
+            "numero": "1",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Gratis il primo anno"
+          },
+          "server": {
+            "os": "Linux",
+            "cdn": "non incluso",
+            "spazio_gb": 1,
+            "supporto": "SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (multi-FTP su Pro/Performance)"
+          },
+          "database": {
+            "numero": "1",
+            "rdbms": "MySQL",
+            "spazio_gb": "250 MB"
+          },
+          "servizi_server": {
+            "dns": "incluso",
+            "cron": "incluso",
+            "file_manager": "Spazio Cliente OVHcloud"
+          },
+          "sicurezza": {
+            "ssl": "Certificati SSL illimitati",
+            "antimalware": "Antivirus e antispam email",
+            "ssh": "non incluso",
+            "antiddos": "Protezione anti-DDoS (L7)",
+            "backup": "Automatici fino a 30 giorni"
+          },
+          "assistenza": {
+            "telefono": "Lun-Ven 08:00-18:00 (+39 02 5560 0423)",
+            "email": "incluso",
+            "ticket": "Chat e ticket",
+            "guide": "presenti online"
+          },
+          "extra": "Cloud europeo sovrano, Disponibilità osservata 99,9%"
+        },
+        {
+          "provider": "OVHcloud",
+          "continente": "Europa",
+          "link_piani": "https://ovhcloud.com",
+          "privacy_policy": "https://ovhcloud.com",
+          "protezione_dati": "https://ovhcloud.com",
+          "condizioni_generali": "https://ovhcloud.com",
+          "piano": "Personale",
+          "costo": {
+            "offerta": 2.99,
+            "durata_offerta": "12 mesi",
+            "regime": 5.99,
+            "fatturazione": "Annuale / Pluriennale",
+            "obbligo": "Annuale"
+          },
+          "siti_web": {
+            "numero": "15",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Gratis il primo anno"
+          },
+          "server": {
+            "os": "Linux",
+            "cdn": "non incluso",
+            "spazio_gb": 100,
+            "supporto": "SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (multi-FTP su Pro/Performance)"
+          },
+          "database": {
+            "numero": "5",
+            "rdbms": "MySQL",
+            "spazio_gb": "1 GB ciascuno"
+          },
+          "servizi_server": {
+            "dns": "incluso",
+            "cron": "incluso",
+            "file_manager": "Spazio Cliente OVHcloud"
+          },
+          "sicurezza": {
+            "ssl": "Certificati SSL illimitati",
+            "antimalware": "Antivirus e antispam email",
+            "ssh": "non incluso",
+            "antiddos": "Protezione anti-DDoS (L7)",
+            "backup": "Automatici fino a 30 giorni"
+          },
+          "assistenza": {
+            "telefono": "Lun-Ven 08:00-18:00 (+39 02 5560 0423)",
+            "email": "incluso",
+            "ticket": "Chat e ticket",
+            "guide": "presenti online"
+          },
+          "extra": "Cloud europeo sovrano, Disponibilità osservata 99,9%"
+        },
+        {
+          "provider": "OVHcloud",
+          "continente": "Europa",
+          "link_piani": "https://ovhcloud.com",
+          "privacy_policy": "https://ovhcloud.com",
+          "protezione_dati": "https://ovhcloud.com",
+          "condizioni_generali": "https://ovhcloud.com",
+          "piano": "Pro",
+          "costo": {
+            "offerta": 1.99,
+            "durata_offerta": "12 mesi",
+            "regime": 9.99,
+            "fatturazione": "Annuale / Pluriennale",
+            "obbligo": "Annuale"
+          },
+          "siti_web": {
+            "numero": "100",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Gratis il primo anno"
+          },
+          "server": {
+            "os": "Linux",
+            "cdn": "opzionale",
+            "spazio_gb": 250,
+            "supporto": "SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (multi-FTP su Pro/Performance)"
+          },
+          "database": {
+            "numero": "10",
+            "rdbms": "MySQL",
+            "spazio_gb": "2 GB ciascuno"
+          },
+          "servizi_server": {
+            "dns": "incluso",
+            "cron": "incluso",
+            "file_manager": "Spazio Cliente OVHcloud"
+          },
+          "sicurezza": {
+            "ssl": "Certificati SSL illimitati",
+            "antimalware": "Antivirus e antispam email",
+            "ssh": "incluso",
+            "antiddos": "Protezione anti-DDoS (L7)",
+            "backup": "Automatici fino a 30 giorni"
+          },
+          "assistenza": {
+            "telefono": "Lun-Ven 08:00-18:00 (+39 02 5560 0423)",
+            "email": "incluso",
+            "ticket": "Chat e ticket",
+            "guide": "presenti online"
+          },
+          "extra": "Cloud europeo sovrano, Disponibilità osservata 99,9%"
+        },
+        {
+          "provider": "OVHcloud",
+          "continente": "Europa",
+          "link_piani": "https://ovhcloud.com",
+          "privacy_policy": "https://ovhcloud.com",
+          "protezione_dati": "https://ovhcloud.com",
+          "condizioni_generali": "https://ovhcloud.com",
+          "piano": "Performance",
+          "costo": {
+            "offerta": 6.99,
+            "durata_offerta": "12 mesi",
+            "regime": 19.99,
+            "fatturazione": "Annuale / Pluriennale",
+            "obbligo": "Annuale"
+          },
+          "siti_web": {
+            "numero": "150",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Gratis il primo anno"
+          },
+          "server": {
+            "os": "Linux",
+            "cdn": "CDN Basic inclusa",
+            "spazio_gb": 500,
+            "supporto": "SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso (multi-FTP su Pro/Performance)"
+          },
+          "database": {
+            "numero": "20",
+            "rdbms": "MySQL",
+            "spazio_gb": "2 GB ciascuno"
+          },
+          "servizi_server": {
+            "dns": "incluso",
+            "cron": "incluso",
+            "file_manager": "Spazio Cliente OVHcloud"
+          },
+          "sicurezza": {
+            "ssl": "Certificati SSL illimitati",
+            "antimalware": "Antivirus e antispam email",
+            "ssh": "incluso",
+            "antiddos": "Protezione anti-DDoS (L7)",
+            "backup": "Automatici fino a 30 giorni"
+          },
+          "assistenza": {
+            "telefono": "Lun-Ven 08:00-18:00 (+39 02 5560 0423)",
+            "email": "incluso",
+            "ticket": "Chat e ticket",
+            "guide": "presenti online"
+          },
+          "extra": "Cloud europeo sovrano, Disponibilità osservata 99,9%"
+        }
+      ]
+    },
+    {
+      "id": "infomaniak",
+      "nome": "Infomaniak",
+      "url_piani": "https://infomaniak.com",
+      "piani": [
+        {
+          "provider": "Infomaniak",
+          "continente": "Europa",
+          "link_piani": "https://infomaniak.com",
+          "privacy_policy": "https://infomaniak.com",
+          "protezione_dati": "https://infomaniak.com",
+          "condizioni_generali": "https://infomaniak.com",
+          "piano": "Hosting Web",
+          "costo": {
+            "offerta": 14.54,
+            "durata_offerta": "30 giorni gratuiti",
+            "regime": 14.54,
+            "fatturazione": "Mensile o Annuale",
+            "obbligo": "Nessuno / Annuale"
+          },
+          "siti_web": {
+            "numero": "20",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 0,
+            "note": "Da registrare separatamente",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "n.d.",
+            "cdn": "n.d.",
+            "banda": "n.d.",
+            "spazio_gb": 250,
+            "supporto": "SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso",
+            "web_server": "Apache",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "illimitati",
+            "rdbms": "MySQL / MariaDB",
+            "spazio_gb": "illimitato",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Automatico in altro datacenter"
+          },
+          "servizi_server": {
+            "php": "Ultime versioni PHP",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso (FastAnycast opzionale)",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "opzionale",
+            "file_manager": "Console Infomaniak Manager"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito / EV Sectigo",
+            "http2_3": "n.d.",
+            "certificazioni": "ISO 27001",
+            "disaster_recovery": "Backup su altro datacenter in Svizzera",
+            "isolamento": "n.d.",
+            "waf": "n.d.",
+            "cms_patching": "incluso",
+            "antimalware": "Antivirus e scanner malware in tempo reale",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso",
+            "antiddos": "Arbor Networks",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Automatico (ripristino fino a 7 giorni)"
+          },
+          "assistenza": {
+            "telefono": "incluso (7/7 dalle 6:00 alle 21:00)",
+            "email": "incluso",
+            "ticket": "incluso",
+            "guide": "presenti online"
+          },
+          "extra": "Data center in Svizzera, 100% energia rinnovabile, 1 indirizzo e-mail gratuito"
+        },
+        {
+          "provider": "Infomaniak",
+          "continente": "Europa",
+          "link_piani": "https://infomaniak.com",
+          "privacy_policy": "https://infomaniak.com",
+          "protezione_dati": "https://infomaniak.com",
+          "condizioni_generali": "https://infomaniak.com",
+          "piano": "Web + Mail",
+          "costo": {
+            "offerta": 13.2,
+            "durata_offerta": "30 giorni gratuiti",
+            "regime": 13.2,
+            "fatturazione": "Mensile o Annuale",
+            "obbligo": "Nessuno / Annuale"
+          },
+          "siti_web": {
+            "numero": "20",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 0,
+            "note": "Da registrare separatamente",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "n.d.",
+            "cdn": "n.d.",
+            "banda": "n.d.",
+            "spazio_gb": 250,
+            "supporto": "SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso",
+            "web_server": "Apache",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "illimitati",
+            "rdbms": "MySQL / MariaDB",
+            "spazio_gb": "illimitato",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Automatico in altro datacenter"
+          },
+          "servizi_server": {
+            "php": "Ultime versioni PHP",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso (FastAnycast opzionale)",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "opzionale",
+            "file_manager": "Console Infomaniak Manager"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito / EV Sectigo",
+            "http2_3": "n.d.",
+            "certificazioni": "ISO 27001",
+            "disaster_recovery": "Backup su altro datacenter in Svizzera",
+            "isolamento": "n.d.",
+            "waf": "n.d.",
+            "cms_patching": "incluso",
+            "antimalware": "Antivirus e scanner malware in tempo reale",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso",
+            "antiddos": "Arbor Networks",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Automatico (ripristino fino a 7 giorni)"
+          },
+          "assistenza": {
+            "telefono": "incluso (7/7 dalle 6:00 alle 21:00)",
+            "email": "incluso",
+            "ticket": "incluso",
+            "guide": "presenti online"
+          },
+          "extra": "Data center in Svizzera, 100% energia rinnovabile, 5 indirizzi e-mail inclusi"
+        }
+      ]
+    },
+    {
+      "id": "scalahosting",
+      "nome": "ScalaHosting",
+      "url_piani": "https://scalahosting.com",
+      "piani": [
+        {
+          "provider": "ScalaHosting",
+          "continente": "Europa",
+          "link_piani": "https://scalahosting.com",
+          "privacy_policy": "https://scalahosting.com",
+          "protezione_dati": "https://scalahosting.com",
+          "condizioni_generali": "https://scalahosting.com",
+          "piano": "Mini",
+          "costo": {
+            "offerta": 2.95,
+            "durata_offerta": "12 / 36 mesi",
+            "regime": 11.95,
+            "fatturazione": "Mensile / Annuale / Triennale",
+            "obbligo": "1 / 12 / 36 mesi"
+          },
+          "siti_web": {
+            "numero": "1",
+            "statistiche": "Google Lighthouse reports (SPanel)"
+          },
+          "dominio": {
+            "numero": 0,
+            "note": "Non incluso",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "OpenLiteSpeed / LSCache (su Cloud)",
+            "cdn": "Integrazione CDN / Cloudflare",
+            "banda": "illimitata",
+            "spazio_gb": 10,
+            "supporto": "NVMe SSD",
+            "traffico": "illimitato",
+            "ftp": "FTP con SSL incluso",
+            "web_server": "n.d.",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "illimitati",
+            "rdbms": "MySQL",
+            "spazio_gb": "n.d.",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Giornaliero automatico"
+          },
+          "servizi_server": {
+            "php": "Più versioni PHP",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "incluso",
+            "supporto_php": "n.d.",
+            "perl": "incluso",
+            "python": "incluso",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "n.d.",
+            "file_manager": "SPanel / cPanel"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito",
+            "http2_3": "n.d.",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "n.d.",
+            "isolamento": "n.d.",
+            "waf": "Firewall avanzato + SShield AI",
+            "cms_patching": "n.d.",
+            "antimalware": "Protezione malware in tempo reale",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "Protezione Brute-Force e blocco IP",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Giornalieri automatici offsite"
+          },
+          "assistenza": {
+            "telefono": "n.d.",
+            "email": "incluso",
+            "ticket": "Live chat e ticket 24/7",
+            "guide": "Knowledge base"
+          },
+          "extra": "Anytime Unconditional Money-back Guarantee, Uptime 99,9%, Migrazione gratuita"
+        },
+        {
+          "provider": "ScalaHosting",
+          "continente": "Europa",
+          "link_piani": "https://scalahosting.com",
+          "privacy_policy": "https://scalahosting.com",
+          "protezione_dati": "https://scalahosting.com",
+          "condizioni_generali": "https://scalahosting.com",
+          "piano": "Start",
+          "costo": {
+            "offerta": 22.46,
+            "durata_offerta": "12 / 36 mesi",
+            "regime": 14.95,
+            "fatturazione": "Mensile / Annuale / Triennale",
+            "obbligo": "1 / 12 / 36 mesi"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "Google Lighthouse reports (SPanel)"
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Dominio gratuito incluso",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "OpenLiteSpeed / LSCache (su Cloud)",
+            "cdn": "Integrazione CDN / Cloudflare",
+            "banda": "illimitata",
+            "spazio_gb": 50,
+            "supporto": "NVMe SSD",
+            "traffico": "illimitato",
+            "ftp": "FTP con SSL incluso",
+            "web_server": "n.d.",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "illimitati",
+            "rdbms": "MySQL",
+            "spazio_gb": "n.d.",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Giornaliero automatico"
+          },
+          "servizi_server": {
+            "php": "Più versioni PHP",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "incluso",
+            "supporto_php": "n.d.",
+            "perl": "incluso",
+            "python": "incluso",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "n.d.",
+            "file_manager": "SPanel / cPanel"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito",
+            "http2_3": "n.d.",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "n.d.",
+            "isolamento": "n.d.",
+            "waf": "Firewall avanzato + SShield AI",
+            "cms_patching": "n.d.",
+            "antimalware": "Protezione malware in tempo reale",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "Protezione Brute-Force e blocco IP",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Giornalieri automatici offsite"
+          },
+          "assistenza": {
+            "telefono": "n.d.",
+            "email": "incluso",
+            "ticket": "Live chat e ticket 24/7",
+            "guide": "Knowledge base"
+          },
+          "extra": "Anytime Unconditional Money-back Guarantee, Uptime 99,9%, Migrazione gratuita"
+        },
+        {
+          "provider": "ScalaHosting",
+          "continente": "Europa",
+          "link_piani": "https://scalahosting.com",
+          "privacy_policy": "https://scalahosting.com",
+          "protezione_dati": "https://scalahosting.com",
+          "condizioni_generali": "https://scalahosting.com",
+          "piano": "Advanced",
+          "costo": {
+            "offerta": 9.95,
+            "durata_offerta": "12 / 36 mesi",
+            "regime": 19.95,
+            "fatturazione": "Mensile / Annuale / Triennale",
+            "obbligo": "1 / 12 / 36 mesi"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "Google Lighthouse reports (SPanel)"
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Dominio gratuito incluso",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "OpenLiteSpeed / LSCache (su Cloud)",
+            "cdn": "Integrazione CDN / Cloudflare",
+            "banda": "illimitata",
+            "spazio_gb": 100,
+            "supporto": "NVMe SSD",
+            "traffico": "illimitato",
+            "ftp": "FTP con SSL incluso",
+            "web_server": "n.d.",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "illimitati",
+            "rdbms": "MySQL",
+            "spazio_gb": "n.d.",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Giornaliero automatico"
+          },
+          "servizi_server": {
+            "php": "Più versioni PHP",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "incluso",
+            "supporto_php": "n.d.",
+            "perl": "incluso",
+            "python": "incluso",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "n.d.",
+            "file_manager": "SPanel / cPanel"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito",
+            "http2_3": "n.d.",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "n.d.",
+            "isolamento": "n.d.",
+            "waf": "Firewall avanzato + SShield AI",
+            "cms_patching": "n.d.",
+            "antimalware": "Protezione malware in tempo reale",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "Protezione Brute-Force e blocco IP",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Giornalieri automatici offsite"
+          },
+          "assistenza": {
+            "telefono": "n.d.",
+            "email": "incluso",
+            "ticket": "Live chat e ticket 24/7",
+            "guide": "Knowledge base"
+          },
+          "extra": "Anytime Unconditional Money-back Guarantee, Uptime 99,9%, Migrazione gratuita"
+        },
+        {
+          "provider": "ScalaHosting",
+          "continente": "Europa",
+          "link_piani": "https://scalahosting.com",
+          "privacy_policy": "https://scalahosting.com",
+          "protezione_dati": "https://scalahosting.com",
+          "condizioni_generali": "https://scalahosting.com",
+          "piano": "Entry Cloud",
+          "costo": {
+            "offerta": 11.21,
+            "durata_offerta": "12 / 36 mesi",
+            "regime": 39.95,
+            "fatturazione": "Mensile / Annuale / Triennale",
+            "obbligo": "1 / 12 / 36 mesi"
+          },
+          "siti_web": {
+            "numero": "Nessun limite",
+            "statistiche": "Google Lighthouse reports (SPanel)"
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Dominio gratuito + IP dedicato",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "OpenLiteSpeed / LSCache (su Cloud)",
+            "cdn": "Integrazione CDN / Cloudflare",
+            "banda": "illimitata",
+            "spazio_gb": 50,
+            "supporto": "NVMe SSD",
+            "traffico": "illimitato",
+            "ftp": "FTP con SSL incluso",
+            "web_server": "n.d.",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "illimitati",
+            "rdbms": "MySQL",
+            "spazio_gb": "n.d.",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Giornaliero automatico"
+          },
+          "servizi_server": {
+            "php": "Più versioni PHP",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "incluso",
+            "supporto_php": "n.d.",
+            "perl": "incluso",
+            "python": "incluso",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "n.d.",
+            "file_manager": "SPanel / cPanel"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito",
+            "http2_3": "n.d.",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "n.d.",
+            "isolamento": "n.d.",
+            "waf": "Firewall avanzato + SShield AI",
+            "cms_patching": "n.d.",
+            "antimalware": "Protezione malware in tempo reale",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso (WP-CLI)",
+            "antiddos": "Protezione Brute-Force e blocco IP",
+            "blocco_bot_ai": "n.d.",
+            "backup": "Giornalieri automatici offsite"
+          },
+          "assistenza": {
+            "telefono": "n.d.",
+            "email": "incluso",
+            "ticket": "Live chat e ticket 24/7",
+            "guide": "Knowledge base"
+          },
+          "extra": "Anytime Unconditional Money-back Guarantee, Uptime 99,9%, Migrazione gratuita"
+        }
+      ]
+    },
+    {
+      "id": "cloud86",
+      "nome": "Cloud86",
+      "url_piani": "https://cloud86.io",
+      "piani": [
+        {
+          "provider": "Cloud86",
+          "continente": "Europa",
+          "link_piani": "https://cloud86.io",
+          "privacy_policy": "https://cloud86.io",
+          "protezione_dati": "https://cloud86.io",
+          "condizioni_generali": "https://cloud86.io",
+          "piano": "Start",
+          "costo": {
+            "offerta": 1.95,
+            "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
+            "regime": 3.95,
+            "fatturazione": "Annuale / Triennale",
+            "obbligo": "12 o 36 mesi"
+          },
+          "siti_web": {
+            "numero": "2",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Dominio .it gratuito (primo periodo)",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "LiteSpeed Cache",
+            "cdn": "QUIC.cloud Enterprise CDN",
+            "banda": "n.d.",
+            "spazio_gb": 5,
+            "supporto": "SSD",
+            "traffico": "250 GB",
+            "ftp": "incluso",
+            "web_server": "n.d.",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "5",
+            "rdbms": "MySQL / MariaDB",
+            "spazio_gb": "n.d.",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Giornaliero automatico (7 giorni)"
+          },
+          "servizi_server": {
+            "php": "7.4, 8.x",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "n.d.",
+            "file_manager": "Plesk"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito",
+            "http2_3": "incluso",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "n.d.",
+            "isolamento": "n.d.",
+            "waf": "incluso",
+            "cms_patching": "n.d.",
+            "antimalware": "Scansioni settimanali e quarantena",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso",
+            "antiddos": "incluso",
+            "blocco_bot_ai": "Anti-bot WebShield",
+            "backup": "Giornaliero (conservazione 7 giorni)"
+          },
+          "assistenza": {
+            "telefono": "incluso (800 137 230)",
+            "email": "incluso",
+            "ticket": "Chat 24/7 e ticket",
+            "guide": "presenti online"
+          },
+          "extra": "Data center nei Paesi Bassi (Groningen, ex Google), Plesk, Supporto base"
+        },
+        {
+          "provider": "Cloud86",
+          "continente": "Europa",
+          "link_piani": "https://cloud86.io",
+          "privacy_policy": "https://cloud86.io",
+          "protezione_dati": "https://cloud86.io",
+          "condizioni_generali": "https://cloud86.io",
+          "piano": "Medium",
+          "costo": {
+            "offerta": 2.95,
+            "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
+            "regime": 7.95,
+            "fatturazione": "Annuale / Triennale",
+            "obbligo": "12 o 36 mesi"
+          },
+          "siti_web": {
+            "numero": "5",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Dominio .it gratuito (primo periodo)",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "LiteSpeed Cache",
+            "cdn": "QUIC.cloud Enterprise CDN",
+            "banda": "n.d.",
+            "spazio_gb": 50,
+            "supporto": "SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso",
+            "web_server": "n.d.",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "10",
+            "rdbms": "MySQL / MariaDB",
+            "spazio_gb": "n.d.",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Giornaliero automatico (7 giorni)"
+          },
+          "servizi_server": {
+            "php": "7.4, 8.x",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "n.d.",
+            "file_manager": "Plesk"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito",
+            "http2_3": "incluso",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "n.d.",
+            "isolamento": "n.d.",
+            "waf": "incluso",
+            "cms_patching": "n.d.",
+            "antimalware": "Scansioni settimanali e quarantena",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso",
+            "antiddos": "incluso",
+            "blocco_bot_ai": "Anti-bot WebShield",
+            "backup": "Giornaliero (conservazione 7 giorni)"
+          },
+          "assistenza": {
+            "telefono": "incluso (800 137 230)",
+            "email": "incluso",
+            "ticket": "Chat 24/7 e ticket",
+            "guide": "presenti online"
+          },
+          "extra": "Data center nei Paesi Bassi (Groningen, ex Google), Plesk, Supporto avanzato"
+        },
+        {
+          "provider": "Cloud86",
+          "continente": "Europa",
+          "link_piani": "https://cloud86.io",
+          "privacy_policy": "https://cloud86.io",
+          "protezione_dati": "https://cloud86.io",
+          "condizioni_generali": "https://cloud86.io",
+          "piano": "Power",
+          "costo": {
+            "offerta": 5.95,
+            "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
+            "regime": 15.95,
+            "fatturazione": "Annuale / Triennale",
+            "obbligo": "12 o 36 mesi"
+          },
+          "siti_web": {
+            "numero": "10",
+            "statistiche": "n.d."
+          },
+          "dominio": {
+            "numero": 1,
+            "note": "Dominio .it gratuito (primo periodo)",
+            "costo_def": "n.d.",
+            "tool_blocco": "n.d."
+          },
+          "server": {
+            "os": "Linux",
+            "cache": "LiteSpeed Cache",
+            "cdn": "QUIC.cloud Enterprise CDN",
+            "banda": "n.d.",
+            "spazio_gb": 100,
+            "supporto": "SSD",
+            "traffico": "illimitato",
+            "ftp": "incluso",
+            "web_server": "n.d.",
+            "hardware_enterprise": "n.d."
+          },
+          "database": {
+            "numero": "20",
+            "rdbms": "MySQL / MariaDB",
+            "spazio_gb": "n.d.",
+            "supporto": "n.d.",
+            "versione": "n.d.",
+            "backup": "Giornaliero automatico (7 giorni)"
+          },
+          "servizi_server": {
+            "php": "7.4, 8.x",
+            "opcache": "n.d.",
+            "redis": "n.d.",
+            "apcu": "n.d.",
+            "php_ini": "n.d.",
+            "supporto_php": "n.d.",
+            "perl": "n.d.",
+            "python": "n.d.",
+            "ruby": "n.d.",
+            "url_rewrite": "n.d.",
+            "test_mail": "n.d.",
+            "dns": "incluso",
+            "cron": "incluso",
+            "redirect_sottodomini": "n.d.",
+            "whois_privacy": "n.d.",
+            "file_manager": "Plesk"
+          },
+          "sicurezza": {
+            "ssl": "Let's Encrypt gratuito",
+            "http2_3": "incluso",
+            "certificazioni": "n.d.",
+            "disaster_recovery": "n.d.",
+            "isolamento": "n.d.",
+            "waf": "incluso",
+            "cms_patching": "n.d.",
+            "antimalware": "Scansioni settimanali e quarantena",
+            "limita_ftp": "n.d.",
+            "ssh": "incluso",
+            "antiddos": "incluso",
+            "blocco_bot_ai": "Anti-bot WebShield",
+            "backup": "Giornaliero (conservazione 7 giorni)"
+          },
+          "assistenza": {
+            "telefono": "incluso (800 137 230)",
+            "email": "incluso",
+            "ticket": "Chat 24/7 e ticket",
+            "guide": "presenti online"
+          },
+          "extra": "Data center nei Paesi Bassi (Groningen, ex Google), Plesk, Supporto avanzato"
+        }
+      ]
+    },
+    {
+      "id": "serverplan",
+      "nome": "ServerPlan",
+      "url_piani": "https://serverplan.com",
+      "piani": null
+    }
+  ]
+}
