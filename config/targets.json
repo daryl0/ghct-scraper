@@ -6,9 +6,115 @@
       "url_piani": "https://ionos.it",
       "url_legali": {
         "privacy": "https://ionos.it",
+        "protezione_dati": "https://ionos.it",
         "condizioni": "https://ionos.it"
       },
-      "parser": "ionos_parser"
+      "parser": "ionos"
+    },
+    {
+      "id": "hostinger",
+      "nome": "Hostinger",
+      "url_piani": "https://hostinger.com",
+      "url_legali": {
+        "privacy": "https://hostinger.it",
+        "protezione_dati": "https://hostinger.it",
+        "condizioni": "https://hostinger.it"
+      },
+      "parser": "hostinger"
+    },
+    {
+      "id": "aruba",
+      "nome": "Aruba",
+      "url_piani": "https://aruba.it",
+      "url_legali": {
+        "privacy": "https://aruba.it",
+        "protezione_dati": "https://aruba.it",
+        "condizioni": "https://aruba.it"
+      },
+      "parser": "aruba"
+    },
+    {
+      "id": "siteground",
+      "nome": "SiteGround",
+      "url_piani": "https://siteground.com",
+      "url_legali": {
+        "privacy": "https://siteground.com",
+        "protezione_dati": "https://siteground.com",
+        "condizioni": "https://siteground.com"
+      },
+      "parser": "siteground"
+    },
+    {
+      "id": "hetzner",
+      "nome": "Hetzner",
+      "url_piani": "https://hetzner.com",
+      "url_legali": {
+        "privacy": "https://hetzner.com",
+        "protezione_dati": "https://hetzner.com",
+        "condizioni": "https://hetzner.com"
+      },
+      "parser": "hetzner"
+    },
+    {
+      "id": "ovhcloud",
+      "nome": "OVHcloud",
+      "url_piani": "https://ovhcloud.com",
+      "url_legali": {
+        "privacy": "https://ovhcloud.com",
+        "protezione_dati": "https://ovhcloud.com",
+        "condizioni": "https://ovhcloud.com"
+      },
+      "parser": "ovhcloud"
+    },
+    {
+      "id": "infomaniak",
+      "nome": "Infomaniak",
+      "url_piani": "https://infomaniak.com",
+      "url_legali": {
+        "privacy": "https://infomaniak.com",
+        "protezione_dati": "https://infomaniak.com",
+        "condizioni": "https://infomaniak.com"
+      },
+      "parser": "infomaniak"
+    },
+    {
+      "id": "scalahosting",
+      "nome": "ScalaHosting",
+      "url_piani": "https://scalahosting.com",
+      "url_legali": {
+        "privacy": "https://scalahosting.com",
+        "protezione_dati": "https://scalahosting.com",
+        "condizioni": "https://scalahosting.com"
+      },
+      "parser": "scalahosting"
+    },
+    {
+      "id": "cloud86",
+      "nome": "Cloud86",
+      "url_piani": "https://cloud86.io",
+      "url_legali": {
+        "privacy": "https://cloud86.io",
+        "protezione_dati": "https://cloud86.io",
+        "condizioni": "https://cloud86.io"
+      },
+      "parser": "cloud86"
+    },
+    {
+      "id": "serverplan",
+      "nome": "ServerPlan",
+      "url_piani": "https://serverplan.com",
+      "url_legali": {
+        "privacy": "https://serverplan.com",
+        "protezione_dati": "https://serverplan.com",
+        "condizioni": "https://serverplan.com"
+      },
+      "parser": "serverplan"
     }
-  ]
+  ],
+  "africa": [],
+  "america_nord": [],
+  "america_sud": [],
+  "antartide": [],
+  "asia": [],
+  "oceania": []
 }
