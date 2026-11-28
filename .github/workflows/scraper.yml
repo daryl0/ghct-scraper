@@ -37,7 +37,7 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GHCT Scraper Bot"
-          git add data/*.json
+          git add data/*.json data/*.xlsx data/*.pdf
           git diff --quiet && git diff --staged --quiet || (git commit -m "Scraping live $(date +'%d/%m/%Y %H:%M')" && git push)
 
       - name: Carica file JSON su IONOS via SFTP
