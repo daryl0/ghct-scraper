@@ -1,3 +1,16 @@
+from __future__ import annotations
+
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+from fpdf import FPDF
+from openpyxl import Workbook
+from openpyxl.styles import Alignment, Font, PatternFill
+from openpyxl.utils import get_column_letter
+
 def collect_all_plans() -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     for json_path in sorted(DATA_DIR.glob("*.json")):
