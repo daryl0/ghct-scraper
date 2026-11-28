@@ -30,7 +30,7 @@ jobs:
 
       - name: Esegui lo scraper dai 10 URL
         run: python src/scraper.py
-        run: python src/analyzer.py
+             python src/analyzer.py
 
       - name: Salva file JSON nel repository GitHub
         run: |
