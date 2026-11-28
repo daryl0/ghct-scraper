@@ -53,6 +53,6 @@ jobs:
           set ssl:verify-certificate no
           mkdir -p /clickandbuilds/GHCT/wp-content/uploads/ghct-data
           cd /clickandbuilds/GHCT/wp-content/uploads/ghct-data
-          mput data/*.json
+          mput data/*.json data/*.xlsx data/*.pdf
           bye
           EOF
