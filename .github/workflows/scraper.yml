@@ -31,7 +31,7 @@ jobs:
       - name: Esegui lo scraper dai 10 URL
         run: python src/scraper.py
       - name: Genera file PDF e XLSX
-        run: python src/analyzer.pyy
+        run: python src/analyzer.py
 
       - name: Salva file JSON nel repository GitHub
         run: |
