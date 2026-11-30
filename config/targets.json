@@ -3,7 +3,7 @@
     {
       "id": "ionos",
       "nome": "IONOS",
-      "url_piani": "https://ionos.it",
+      "url_piani": "https://www.ionos.it/hosting/web-hosting",
       "url_legali": {
         "privacy": "https://ionos.it",
         "protezione_dati": "https://ionos.it",
@@ -14,7 +14,7 @@
     {
       "id": "hostinger",
       "nome": "Hostinger",
-      "url_piani": "https://hostinger.com",
+      "url_piani": "https://www.hostinger.com/it/prezzi?plan=shared_and_cloud_grouped_short#compare-table",
       "url_legali": {
         "privacy": "https://hostinger.it",
         "protezione_dati": "https://hostinger.it",
@@ -25,7 +25,7 @@
     {
       "id": "aruba",
       "nome": "Aruba",
-      "url_piani": "https://aruba.it",
+      "url_piani": "https://hosting.aruba.it/web-hosting/linux#confronta",
       "url_legali": {
         "privacy": "https://aruba.it",
         "protezione_dati": "https://aruba.it",
@@ -36,7 +36,7 @@
     {
       "id": "siteground",
       "nome": "SiteGround",
-      "url_piani": "https://siteground.com",
+      "url_piani": "https://it.siteground.com/hosting-web",
       "url_legali": {
         "privacy": "https://siteground.com",
         "protezione_dati": "https://siteground.com",
@@ -47,7 +47,7 @@
     {
       "id": "hetzner",
       "nome": "Hetzner",
-      "url_piani": "https://hetzner.com",
+      "url_piani": "https://www.hetzner.com/webhosting",
       "url_legali": {
         "privacy": "https://hetzner.com",
         "protezione_dati": "https://hetzner.com",
@@ -58,7 +58,7 @@
     {
       "id": "ovhcloud",
       "nome": "OVHcloud",
-      "url_piani": "https://ovhcloud.com",
+      "url_piani": "https://www.ovhcloud.com/it/web-hosting",
       "url_legali": {
         "privacy": "https://ovhcloud.com",
         "protezione_dati": "https://ovhcloud.com",
@@ -69,7 +69,7 @@
     {
       "id": "infomaniak",
       "nome": "Infomaniak",
-      "url_piani": "https://infomaniak.com",
+      "url_piani": "https://www.infomaniak.com/it/hosting/hosting-web",
       "url_legali": {
         "privacy": "https://infomaniak.com",
         "protezione_dati": "https://infomaniak.com",
@@ -80,7 +80,7 @@
     {
       "id": "scalahosting",
       "nome": "ScalaHosting",
-      "url_piani": "https://scalahosting.com",
+      "url_piani": "https://www.scalahosting.com/web-hosting-for-small-business.html",
       "url_legali": {
         "privacy": "https://scalahosting.com",
         "protezione_dati": "https://scalahosting.com",
@@ -91,7 +91,7 @@
     {
       "id": "cloud86",
       "nome": "Cloud86",
-      "url_piani": "https://cloud86.io",
+      "url_piani": "https://cloud86.io/it/web-hosting",
       "url_legali": {
         "privacy": "https://cloud86.io",
         "protezione_dati": "https://cloud86.io",
@@ -102,7 +102,7 @@
     {
       "id": "serverplan",
       "nome": "ServerPlan",
-      "url_piani": "https://serverplan.com",
+      "url_piani": "https://www.serverplan.com/hosting",
       "url_legali": {
         "privacy": "https://serverplan.com",
         "protezione_dati": "https://serverplan.com",
