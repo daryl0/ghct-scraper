@@ -619,12 +619,36 @@
         }
       ]
     },
+{
+  "id": "aruba",
+  "nome": "Aruba",
+  "url_piani": "https://aruba.it",
+  "piani": [
     {
-      "id": "aruba",
-      "nome": "Aruba",
-      "url_piani": "https://hosting.aruba.it/web-hosting/linux#confronta",
-      "piani": null
-    },
+      "provider": "Aruba",
+      "continente": "Europa",
+      "piano": "Hosting Linux Basic / Easy / Advanced",
+      "costo": {
+        "offerta": "9.90€ - 19.90€ per i primi 12 mesi",
+        "regime": "34.99€ - 79.99€ annuali"
+      },
+      "server": {
+        "os": "Linux",
+        "cache": "HiSpeed con AI",
+        "banda": "2 Gbit/s best effort",
+        "spazio_gb": "illimitati",
+        "traffico": "illimitati",
+        "web_server": "Apache 2.4"
+      },
+      "sicurezza": {
+        "ssl": "incluso e preinstallato",
+        "antiddos": "incluso",
+        "backup": "1-7 giorni"
+      },
+      "assistenza": "Gratuita 24/7 (telefono, email, ticket)"
+    }
+  ]
+}
     {
       "id": "siteground",
       "nome": "SiteGround",
