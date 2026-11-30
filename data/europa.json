@@ -1,23 +1,23 @@
 {
   "continente": "europa",
-  "ultimo_aggiornamento": "2026-11-30T03:54:27Z",
+  "ultimo_aggiornamento": "2026-11-30T10:41:59Z",
   "totale_provider": 10,
   "provider": [
     {
       "id": "ionos",
       "nome": "IONOS",
-      "url_piani": "https://ionos.it",
+      "url_piani": "https://www.ionos.it/hosting/web-hosting",
       "piani": [
         {
           "provider": "IONOS",
           "continente": "Europa",
-          "link_piani": "https://ionos.it",
+          "link_piani": "https://www.ionos.it/hosting/web-hosting",
           "privacy_policy": "https://ionos.it",
           "protezione_dati": "https://ionos.it",
           "condizioni_generali": "https://ionos.it",
           "piano": "Standard",
           "costo": {
-            "offerta": 25.0,
+            "offerta": 0.0,
             "durata_offerta": "6 mesi",
             "regime": 5.0,
             "fatturazione": "Mensile",
@@ -97,7 +97,7 @@
         {
           "provider": "IONOS",
           "continente": "Europa",
-          "link_piani": "https://ionos.it",
+          "link_piani": "https://www.ionos.it/hosting/web-hosting",
           "privacy_policy": "https://ionos.it",
           "protezione_dati": "https://ionos.it",
           "condizioni_generali": "https://ionos.it",
@@ -183,7 +183,7 @@
         {
           "provider": "IONOS",
           "continente": "Europa",
-          "link_piani": "https://ionos.it",
+          "link_piani": "https://www.ionos.it/hosting/web-hosting",
           "privacy_policy": "https://ionos.it",
           "protezione_dati": "https://ionos.it",
           "condizioni_generali": "https://ionos.it",
@@ -269,7 +269,7 @@
         {
           "provider": "IONOS",
           "continente": "Europa",
-          "link_piani": "https://ionos.it",
+          "link_piani": "https://www.ionos.it/hosting/web-hosting",
           "privacy_policy": "https://ionos.it",
           "protezione_dati": "https://ionos.it",
           "condizioni_generali": "https://ionos.it",
@@ -357,20 +357,20 @@
     {
       "id": "hostinger",
       "nome": "Hostinger",
-      "url_piani": "https://hostinger.com",
+      "url_piani": "https://www.hostinger.com/it/prezzi?plan=shared_and_cloud_grouped_short#compare-table",
       "piani": [
         {
           "provider": "Hostinger",
           "continente": "Europa",
-          "link_piani": "https://hostinger.com",
+          "link_piani": "https://www.hostinger.com/it/prezzi?plan=shared_and_cloud_grouped_short#compare-table",
           "privacy_policy": "https://hostinger.it",
           "protezione_dati": "https://hostinger.it",
           "condizioni_generali": "https://hostinger.it",
           "piano": "Premium",
           "costo": {
-            "offerta": 1.99,
+            "offerta": 9.99,
             "durata_offerta": "48 mesi",
-            "regime": 12.99,
+            "regime": 9.99,
             "fatturazione": "Anticipata (12/24/48 mesi)",
             "obbligo": "Annuale / Pluriennale"
           },
@@ -448,15 +448,15 @@
         {
           "provider": "Hostinger",
           "continente": "Europa",
-          "link_piani": "https://hostinger.com",
+          "link_piani": "https://www.hostinger.com/it/prezzi?plan=shared_and_cloud_grouped_short#compare-table",
           "privacy_policy": "https://hostinger.it",
           "protezione_dati": "https://hostinger.it",
           "condizioni_generali": "https://hostinger.it",
           "piano": "Unlimited",
           "costo": {
-            "offerta": 2.79,
+            "offerta": 16.99,
             "durata_offerta": "48 mesi",
-            "regime": 18.99,
+            "regime": 9.99,
             "fatturazione": "Anticipata (12/24/48 mesi)",
             "obbligo": "Annuale / Pluriennale"
           },
@@ -534,15 +534,15 @@
         {
           "provider": "Hostinger",
           "continente": "Europa",
-          "link_piani": "https://hostinger.com",
+          "link_piani": "https://www.hostinger.com/it/prezzi?plan=shared_and_cloud_grouped_short#compare-table",
           "privacy_policy": "https://hostinger.it",
           "protezione_dati": "https://hostinger.it",
           "condizioni_generali": "https://hostinger.it",
           "piano": "Cloud Startup",
           "costo": {
-            "offerta": 7.99,
+            "offerta": 23.99,
             "durata_offerta": "48 mesi",
-            "regime": 25.99,
+            "regime": 9.99,
             "fatturazione": "Anticipata (12/24/48 mesi)",
             "obbligo": "Annuale / Pluriennale"
           },
@@ -622,18 +622,18 @@
     {
       "id": "aruba",
       "nome": "Aruba",
-      "url_piani": "https://aruba.it",
+      "url_piani": "https://hosting.aruba.it/web-hosting/linux#confronta",
       "piani": null
     },
     {
       "id": "siteground",
       "nome": "SiteGround",
-      "url_piani": "https://siteground.com",
+      "url_piani": "https://it.siteground.com/hosting-web",
       "piani": [
         {
           "provider": "SiteGround",
           "continente": "Europa",
-          "link_piani": "https://siteground.com",
+          "link_piani": "https://it.siteground.com/hosting-web",
           "privacy_policy": "https://siteground.com",
           "protezione_dati": "https://siteground.com",
           "condizioni_generali": "https://siteground.com",
@@ -719,7 +719,7 @@
         {
           "provider": "SiteGround",
           "continente": "Europa",
-          "link_piani": "https://siteground.com",
+          "link_piani": "https://it.siteground.com/hosting-web",
           "privacy_policy": "https://siteground.com",
           "protezione_dati": "https://siteground.com",
           "condizioni_generali": "https://siteground.com",
@@ -805,7 +805,7 @@
         {
           "provider": "SiteGround",
           "continente": "Europa",
-          "link_piani": "https://siteground.com",
+          "link_piani": "https://it.siteground.com/hosting-web",
           "privacy_policy": "https://siteground.com",
           "protezione_dati": "https://siteground.com",
           "condizioni_generali": "https://siteground.com",
@@ -893,18 +893,18 @@
     {
       "id": "hetzner",
       "nome": "Hetzner",
-      "url_piani": "https://hetzner.com",
+      "url_piani": "https://www.hetzner.com/webhosting",
       "piani": []
     },
     {
       "id": "ovhcloud",
       "nome": "OVHcloud",
-      "url_piani": "https://ovhcloud.com",
+      "url_piani": "https://www.ovhcloud.com/it/web-hosting",
       "piani": [
         {
           "provider": "OVHcloud",
           "continente": "Europa",
-          "link_piani": "https://ovhcloud.com",
+          "link_piani": "https://www.ovhcloud.com/it/web-hosting",
           "privacy_policy": "https://ovhcloud.com",
           "protezione_dati": "https://ovhcloud.com",
           "condizioni_generali": "https://ovhcloud.com",
@@ -960,13 +960,13 @@
         {
           "provider": "OVHcloud",
           "continente": "Europa",
-          "link_piani": "https://ovhcloud.com",
+          "link_piani": "https://www.ovhcloud.com/it/web-hosting",
           "privacy_policy": "https://ovhcloud.com",
           "protezione_dati": "https://ovhcloud.com",
           "condizioni_generali": "https://ovhcloud.com",
           "piano": "Personale",
           "costo": {
-            "offerta": 2.99,
+            "offerta": 1.59,
             "durata_offerta": "12 mesi",
             "regime": 5.99,
             "fatturazione": "Annuale / Pluriennale",
@@ -1016,13 +1016,13 @@
         {
           "provider": "OVHcloud",
           "continente": "Europa",
-          "link_piani": "https://ovhcloud.com",
+          "link_piani": "https://www.ovhcloud.com/it/web-hosting",
           "privacy_policy": "https://ovhcloud.com",
           "protezione_dati": "https://ovhcloud.com",
           "condizioni_generali": "https://ovhcloud.com",
           "piano": "Pro",
           "costo": {
-            "offerta": 1.99,
+            "offerta": 1.59,
             "durata_offerta": "12 mesi",
             "regime": 9.99,
             "fatturazione": "Annuale / Pluriennale",
@@ -1072,13 +1072,13 @@
         {
           "provider": "OVHcloud",
           "continente": "Europa",
-          "link_piani": "https://ovhcloud.com",
+          "link_piani": "https://www.ovhcloud.com/it/web-hosting",
           "privacy_policy": "https://ovhcloud.com",
           "protezione_dati": "https://ovhcloud.com",
           "condizioni_generali": "https://ovhcloud.com",
           "piano": "Performance",
           "costo": {
-            "offerta": 6.99,
+            "offerta": 1.59,
             "durata_offerta": "12 mesi",
             "regime": 19.99,
             "fatturazione": "Annuale / Pluriennale",
@@ -1130,20 +1130,20 @@
     {
       "id": "infomaniak",
       "nome": "Infomaniak",
-      "url_piani": "https://infomaniak.com",
+      "url_piani": "https://www.infomaniak.com/it/hosting/hosting-web",
       "piani": [
         {
           "provider": "Infomaniak",
           "continente": "Europa",
-          "link_piani": "https://infomaniak.com",
+          "link_piani": "https://www.infomaniak.com/it/hosting/hosting-web",
           "privacy_policy": "https://infomaniak.com",
           "protezione_dati": "https://infomaniak.com",
           "condizioni_generali": "https://infomaniak.com",
           "piano": "Hosting Web",
           "costo": {
-            "offerta": 14.54,
+            "offerta": 10.91,
             "durata_offerta": "30 giorni gratuiti",
-            "regime": 14.54,
+            "regime": 10.91,
             "fatturazione": "Mensile o Annuale",
             "obbligo": "Nessuno / Annuale"
           },
@@ -1221,7 +1221,7 @@
         {
           "provider": "Infomaniak",
           "continente": "Europa",
-          "link_piani": "https://infomaniak.com",
+          "link_piani": "https://www.infomaniak.com/it/hosting/hosting-web",
           "privacy_policy": "https://infomaniak.com",
           "protezione_dati": "https://infomaniak.com",
           "condizioni_generali": "https://infomaniak.com",
@@ -1309,12 +1309,12 @@
     {
       "id": "scalahosting",
       "nome": "ScalaHosting",
-      "url_piani": "https://scalahosting.com",
+      "url_piani": "https://www.scalahosting.com/web-hosting-for-small-business.html",
       "piani": [
         {
           "provider": "ScalaHosting",
           "continente": "Europa",
-          "link_piani": "https://scalahosting.com",
+          "link_piani": "https://www.scalahosting.com/web-hosting-for-small-business.html",
           "privacy_policy": "https://scalahosting.com",
           "protezione_dati": "https://scalahosting.com",
           "condizioni_generali": "https://scalahosting.com",
@@ -1400,13 +1400,13 @@
         {
           "provider": "ScalaHosting",
           "continente": "Europa",
-          "link_piani": "https://scalahosting.com",
+          "link_piani": "https://www.scalahosting.com/web-hosting-for-small-business.html",
           "privacy_policy": "https://scalahosting.com",
           "protezione_dati": "https://scalahosting.com",
           "condizioni_generali": "https://scalahosting.com",
           "piano": "Start",
           "costo": {
-            "offerta": 22.46,
+            "offerta": 2.95,
             "durata_offerta": "12 / 36 mesi",
             "regime": 14.95,
             "fatturazione": "Mensile / Annuale / Triennale",
@@ -1486,13 +1486,13 @@
         {
           "provider": "ScalaHosting",
           "continente": "Europa",
-          "link_piani": "https://scalahosting.com",
+          "link_piani": "https://www.scalahosting.com/web-hosting-for-small-business.html",
           "privacy_policy": "https://scalahosting.com",
           "protezione_dati": "https://scalahosting.com",
           "condizioni_generali": "https://scalahosting.com",
           "piano": "Advanced",
           "costo": {
-            "offerta": 9.95,
+            "offerta": 5.95,
             "durata_offerta": "12 / 36 mesi",
             "regime": 19.95,
             "fatturazione": "Mensile / Annuale / Triennale",
@@ -1572,7 +1572,7 @@
         {
           "provider": "ScalaHosting",
           "continente": "Europa",
-          "link_piani": "https://scalahosting.com",
+          "link_piani": "https://www.scalahosting.com/web-hosting-for-small-business.html",
           "privacy_policy": "https://scalahosting.com",
           "protezione_dati": "https://scalahosting.com",
           "condizioni_generali": "https://scalahosting.com",
@@ -1660,12 +1660,12 @@
     {
       "id": "cloud86",
       "nome": "Cloud86",
-      "url_piani": "https://cloud86.io",
+      "url_piani": "https://cloud86.io/it/web-hosting",
       "piani": [
         {
           "provider": "Cloud86",
           "continente": "Europa",
-          "link_piani": "https://cloud86.io",
+          "link_piani": "https://cloud86.io/it/web-hosting",
           "privacy_policy": "https://cloud86.io",
           "protezione_dati": "https://cloud86.io",
           "condizioni_generali": "https://cloud86.io",
@@ -1673,7 +1673,7 @@
           "costo": {
             "offerta": 1.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 3.95,
+            "regime": 142.2,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
@@ -1751,7 +1751,7 @@
         {
           "provider": "Cloud86",
           "continente": "Europa",
-          "link_piani": "https://cloud86.io",
+          "link_piani": "https://cloud86.io/it/web-hosting",
           "privacy_policy": "https://cloud86.io",
           "protezione_dati": "https://cloud86.io",
           "condizioni_generali": "https://cloud86.io",
@@ -1759,7 +1759,7 @@
           "costo": {
             "offerta": 2.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 7.95,
+            "regime": 286.2,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
@@ -1837,7 +1837,7 @@
         {
           "provider": "Cloud86",
           "continente": "Europa",
-          "link_piani": "https://cloud86.io",
+          "link_piani": "https://cloud86.io/it/web-hosting",
           "privacy_policy": "https://cloud86.io",
           "protezione_dati": "https://cloud86.io",
           "condizioni_generali": "https://cloud86.io",
@@ -1845,7 +1845,7 @@
           "costo": {
             "offerta": 5.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 15.95,
+            "regime": 574.2,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
@@ -1925,7 +1925,7 @@
     {
       "id": "serverplan",
       "nome": "ServerPlan",
-      "url_piani": "https://serverplan.com",
+      "url_piani": "https://www.serverplan.com/hosting",
       "piani": null
     }
   ]
