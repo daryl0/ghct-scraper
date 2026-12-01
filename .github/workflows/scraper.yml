@@ -41,19 +41,20 @@ jobs:
           git add data/*.json data/*.xlsx data/*.pdf
           git diff --quiet && git diff --staged --quiet || (git commit -m "Scraping live $(date +'%d/%m/%Y %H:%M')" && git push)
 
-      - name: Carica file JSON su IONOS via SFTP
+           - name: Carica file JSON su IONOS via SFTP
         env:
           SFTP_HOST: ${{ secrets.FTP_SERVER }}
           SFTP_USER: ${{ secrets.FTP_USERNAME }}
           LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          REMOTE_DIR: ${{ vars.SFTP_REMOTE_DIR }}
         run: |
           echo "Connessione SFTP a $SFTP_HOST con utente $SFTP_USER..."
           sudo apt-get update && sudo apt-get install -y lftp
           lftp --env-password -u "$SFTP_USER" sftp://"$SFTP_HOST":22 <<EOF
           set sftp:auto-confirm yes
           set ssl:verify-certificate no
-          mkdir -p /clickandbuilds/GHCT/wp-content/uploads/ghct-data
-          cd /clickandbuilds/GHCT/wp-content/uploads/ghct-data
+          mkdir -p "$REMOTE_DIR"
+          cd "$REMOTE_DIR"
           mput data/*.json data/*.xlsx data/*.pdf
           bye
           EOF
