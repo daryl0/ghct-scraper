@@ -1,7 +1,7 @@
 {
   "continente": "europa",
-  "ultimo_aggiornamento": "2026-11-30T16:25:29Z",
-  "totale_provider": 10,
+  "ultimo_aggiornamento": "2026-12-01T11:27:11Z",
+  "totale_provider": 7,
   "provider": [
     {
       "id": "ionos",
@@ -620,12 +620,6 @@
       ]
     },
     {
-      "id": "aruba",
-      "nome": "Aruba",
-      "url_piani": "https://hosting.aruba.it/web-hosting/linux#confronta",
-      "piani": null
-    },
-    {
       "id": "siteground",
       "nome": "SiteGround",
       "url_piani": "https://it.siteground.com/hosting-web",
@@ -889,12 +883,6 @@
           "extra": "Google Cloud Platform, Uptime 99,9%, Migrazione gratuita. Circa 400.000 visite/mese, Staging + Git, DNS privata, White Label"
         }
       ]
-    },
-    {
-      "id": "hetzner",
-      "nome": "Hetzner",
-      "url_piani": "https://www.hetzner.com/webhosting",
-      "piani": []
     },
     {
       "id": "ovhcloud",
@@ -1921,12 +1909,6 @@
           "extra": "Data center nei Paesi Bassi (Groningen, ex Google), Plesk, Supporto avanzato"
         }
       ]
-    },
-    {
-      "id": "serverplan",
-      "nome": "ServerPlan",
-      "url_piani": "https://www.serverplan.com/hosting",
-      "piani": null
     }
   ]
 }
