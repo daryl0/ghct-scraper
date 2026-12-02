@@ -1,6 +1,6 @@
 {
   "continente": "europa",
-  "ultimo_aggiornamento": "2026-12-01T11:27:11Z",
+  "ultimo_aggiornamento": "2026-12-02T18:02:45Z",
   "totale_provider": 7,
   "provider": [
     {
@@ -954,7 +954,7 @@
           "condizioni_generali": "https://ovhcloud.com",
           "piano": "Personale",
           "costo": {
-            "offerta": 1.59,
+            "offerta": 2.99,
             "durata_offerta": "12 mesi",
             "regime": 5.99,
             "fatturazione": "Annuale / Pluriennale",
@@ -1066,7 +1066,7 @@
           "condizioni_generali": "https://ovhcloud.com",
           "piano": "Performance",
           "costo": {
-            "offerta": 1.59,
+            "offerta": 6.99,
             "durata_offerta": "12 mesi",
             "regime": 19.99,
             "fatturazione": "Annuale / Pluriennale",
@@ -1566,7 +1566,7 @@
           "condizioni_generali": "https://scalahosting.com",
           "piano": "Entry Cloud",
           "costo": {
-            "offerta": 11.21,
+            "offerta": 11.96,
             "durata_offerta": "12 / 36 mesi",
             "regime": 39.95,
             "fatturazione": "Mensile / Annuale / Triennale",
