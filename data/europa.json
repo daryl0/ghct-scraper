@@ -1,6 +1,6 @@
 {
   "continente": "europa",
-  "ultimo_aggiornamento": "2026-12-14T10:32:33Z",
+  "ultimo_aggiornamento": "2026-12-15T16:27:33Z",
   "totale_provider": 7,
   "provider": [
     {
@@ -540,7 +540,7 @@
           "condizioni_generali": "https://hostinger.it",
           "piano": "Cloud Startup",
           "costo": {
-            "offerta": 0.59,
+            "offerta": 7.99,
             "durata_offerta": "48 mesi",
             "regime": 25.99,
             "fatturazione": "Anticipata (12/24/48 mesi)",
@@ -1661,7 +1661,7 @@
           "costo": {
             "offerta": 1.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 3.95,
+            "regime": 142.2,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
@@ -1747,7 +1747,7 @@
           "costo": {
             "offerta": 2.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 7.95,
+            "regime": 286.2,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
@@ -1833,7 +1833,7 @@
           "costo": {
             "offerta": 5.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 15.95,
+            "regime": 574.2,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
