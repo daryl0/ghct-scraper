@@ -1,6 +1,6 @@
 {
   "continente": "europa",
-  "ultimo_aggiornamento": "2026-12-20T01:43:10Z",
+  "ultimo_aggiornamento": "2026-12-21T01:52:39Z",
   "totale_provider": 7,
   "provider": [
     {
@@ -1661,7 +1661,7 @@
           "costo": {
             "offerta": 1.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 3.95,
+            "regime": 142.2,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
@@ -1747,7 +1747,7 @@
           "costo": {
             "offerta": 2.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 7.95,
+            "regime": 286.2,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
@@ -1833,7 +1833,7 @@
           "costo": {
             "offerta": 5.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 15.95,
+            "regime": 574.2,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
