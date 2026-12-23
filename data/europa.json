@@ -1,7 +1,7 @@
 {
   "continente": "europa",
-  "ultimo_aggiornamento": "2026-12-22T03:43:20Z",
-  "totale_provider": 7,
+  "ultimo_aggiornamento": "2026-12-23T03:09:05Z",
+  "totale_provider": 6,
   "provider": [
     {
       "id": "ionos",
@@ -616,271 +616,6 @@
             "guide": "Knowledge base e Academy"
           },
           "extra": "AI Builder, Data center globali, Garanzia rimborso 30 giorni"
-        }
-      ]
-    },
-    {
-      "id": "siteground",
-      "nome": "SiteGround",
-      "url_piani": "https://it.siteground.com/hosting-web",
-      "piani": [
-        {
-          "provider": "SiteGround",
-          "continente": "Europa",
-          "link_piani": "https://it.siteground.com/hosting-web",
-          "privacy_policy": "https://siteground.com",
-          "protezione_dati": "https://siteground.com",
-          "condizioni_generali": "https://siteground.com",
-          "piano": "StartUp",
-          "costo": {
-            "offerta": 1.99,
-            "durata_offerta": "12 mesi",
-            "regime": 15.99,
-            "fatturazione": "Annuale",
-            "obbligo": "12 mesi"
-          },
-          "siti_web": {
-            "numero": "1",
-            "statistiche": "n.d."
-          },
-          "dominio": {
-            "numero": 1,
-            "note": "Gratuito per il primo anno",
-            "costo_def": "n.d.",
-            "tool_blocco": "n.d."
-          },
-          "server": {
-            "os": "Linux",
-            "cache": "SuperCacher multilivello (NGINX + Memcached)",
-            "cdn": "CDN integrata gratuita (170+ località)",
-            "banda": "n.d.",
-            "spazio_gb": 10,
-            "supporto": "SSD (Infrastruttura Google Cloud)",
-            "traffico": "illimitato",
-            "ftp": "incluso",
-            "web_server": "NGINX",
-            "hardware_enterprise": "n.d."
-          },
-          "database": {
-            "numero": "illimitati",
-            "rdbms": "MySQL ottimizzato",
-            "spazio_gb": "n.d.",
-            "supporto": "n.d.",
-            "versione": "n.d.",
-            "backup": "Giornalieri geodistribuiti (30 giorni)"
-          },
-          "servizi_server": {
-            "php": "PHP ultraveloce gestito",
-            "opcache": "n.d.",
-            "redis": "n.d.",
-            "apcu": "n.d.",
-            "php_ini": "n.d.",
-            "supporto_php": "n.d.",
-            "perl": "n.d.",
-            "python": "n.d.",
-            "ruby": "n.d.",
-            "url_rewrite": "n.d.",
-            "test_mail": "n.d.",
-            "dns": "incluso",
-            "cron": "incluso",
-            "redirect_sottodomini": "n.d.",
-            "whois_privacy": "n.d.",
-            "file_manager": "Site Tools"
-          },
-          "sicurezza": {
-            "ssl": "Let's Encrypt gratuito (Wildcard su DNS SG)",
-            "http2_3": "n.d.",
-            "certificazioni": "n.d.",
-            "disaster_recovery": "Backup distribuiti in più località",
-            "isolamento": "Container di account isolati",
-            "waf": "Firewall intelligente aggiornato giornalmente",
-            "cms_patching": "Aggiornamenti automatici gestiti",
-            "antimalware": "Scansione giornaliera e rimozione gratuita",
-            "limita_ftp": "n.d.",
-            "ssh": "incluso (WP-CLI)",
-            "antiddos": "Protezione DDoS sempre attiva",
-            "blocco_bot_ai": "Protezione anti-bot basata su IA",
-            "backup": "Giornalieri automatici (fino a 30 giorni)"
-          },
-          "assistenza": {
-            "telefono": "n.d.",
-            "email": "incluso",
-            "ticket": "Chat dal vivo e ticket 24/7",
-            "guide": "Knowledge Base (1.800+ risorse)"
-          },
-          "extra": "Google Cloud Platform, Uptime 99,9%, Migrazione gratuita. Circa 10.000 visite/mese, 1 app Node.js"
-        },
-        {
-          "provider": "SiteGround",
-          "continente": "Europa",
-          "link_piani": "https://it.siteground.com/hosting-web",
-          "privacy_policy": "https://siteground.com",
-          "protezione_dati": "https://siteground.com",
-          "condizioni_generali": "https://siteground.com",
-          "piano": "GrowBig",
-          "costo": {
-            "offerta": 3.99,
-            "durata_offerta": "12 mesi",
-            "regime": 27.99,
-            "fatturazione": "Annuale",
-            "obbligo": "12 mesi"
-          },
-          "siti_web": {
-            "numero": "Nessun limite",
-            "statistiche": "n.d."
-          },
-          "dominio": {
-            "numero": 1,
-            "note": "Gratuito per il primo anno",
-            "costo_def": "n.d.",
-            "tool_blocco": "n.d."
-          },
-          "server": {
-            "os": "Linux",
-            "cache": "SuperCacher multilivello (NGINX + Memcached)",
-            "cdn": "CDN integrata gratuita (170+ località)",
-            "banda": "n.d.",
-            "spazio_gb": 50,
-            "supporto": "SSD (Infrastruttura Google Cloud)",
-            "traffico": "illimitato",
-            "ftp": "incluso",
-            "web_server": "NGINX",
-            "hardware_enterprise": "n.d."
-          },
-          "database": {
-            "numero": "illimitati",
-            "rdbms": "MySQL ottimizzato",
-            "spazio_gb": "n.d.",
-            "supporto": "n.d.",
-            "versione": "n.d.",
-            "backup": "Giornalieri geodistribuiti (30 giorni)"
-          },
-          "servizi_server": {
-            "php": "PHP ultraveloce gestito",
-            "opcache": "n.d.",
-            "redis": "n.d.",
-            "apcu": "n.d.",
-            "php_ini": "n.d.",
-            "supporto_php": "n.d.",
-            "perl": "n.d.",
-            "python": "n.d.",
-            "ruby": "n.d.",
-            "url_rewrite": "n.d.",
-            "test_mail": "n.d.",
-            "dns": "incluso",
-            "cron": "incluso",
-            "redirect_sottodomini": "n.d.",
-            "whois_privacy": "n.d.",
-            "file_manager": "Site Tools"
-          },
-          "sicurezza": {
-            "ssl": "Let's Encrypt gratuito (Wildcard su DNS SG)",
-            "http2_3": "n.d.",
-            "certificazioni": "n.d.",
-            "disaster_recovery": "Backup distribuiti in più località",
-            "isolamento": "Container di account isolati",
-            "waf": "Firewall intelligente aggiornato giornalmente",
-            "cms_patching": "Aggiornamenti automatici gestiti",
-            "antimalware": "Scansione giornaliera e rimozione gratuita",
-            "limita_ftp": "n.d.",
-            "ssh": "incluso (WP-CLI)",
-            "antiddos": "Protezione DDoS sempre attiva",
-            "blocco_bot_ai": "Protezione anti-bot basata su IA",
-            "backup": "Giornalieri automatici (fino a 30 giorni)"
-          },
-          "assistenza": {
-            "telefono": "n.d.",
-            "email": "incluso",
-            "ticket": "Chat dal vivo e ticket 24/7",
-            "guide": "Knowledge Base (1.800+ risorse)"
-          },
-          "extra": "Google Cloud Platform, Uptime 99,9%, Migrazione gratuita. Circa 100.000 visite/mese, Staging, Backup on-demand, PHP +30% veloce"
-        },
-        {
-          "provider": "SiteGround",
-          "continente": "Europa",
-          "link_piani": "https://it.siteground.com/hosting-web",
-          "privacy_policy": "https://siteground.com",
-          "protezione_dati": "https://siteground.com",
-          "condizioni_generali": "https://siteground.com",
-          "piano": "GoGeek",
-          "costo": {
-            "offerta": 5.99,
-            "durata_offerta": "12 mesi",
-            "regime": 39.99,
-            "fatturazione": "Annuale",
-            "obbligo": "12 mesi"
-          },
-          "siti_web": {
-            "numero": "Nessun limite",
-            "statistiche": "n.d."
-          },
-          "dominio": {
-            "numero": 1,
-            "note": "Gratuito per il primo anno",
-            "costo_def": "n.d.",
-            "tool_blocco": "n.d."
-          },
-          "server": {
-            "os": "Linux",
-            "cache": "SuperCacher multilivello (NGINX + Memcached)",
-            "cdn": "CDN integrata gratuita (170+ località)",
-            "banda": "n.d.",
-            "spazio_gb": 100,
-            "supporto": "SSD (Infrastruttura Google Cloud)",
-            "traffico": "illimitato",
-            "ftp": "incluso",
-            "web_server": "NGINX",
-            "hardware_enterprise": "n.d."
-          },
-          "database": {
-            "numero": "illimitati",
-            "rdbms": "MySQL ottimizzato",
-            "spazio_gb": "n.d.",
-            "supporto": "n.d.",
-            "versione": "n.d.",
-            "backup": "Giornalieri geodistribuiti (30 giorni)"
-          },
-          "servizi_server": {
-            "php": "PHP ultraveloce gestito",
-            "opcache": "n.d.",
-            "redis": "n.d.",
-            "apcu": "n.d.",
-            "php_ini": "n.d.",
-            "supporto_php": "n.d.",
-            "perl": "n.d.",
-            "python": "n.d.",
-            "ruby": "n.d.",
-            "url_rewrite": "n.d.",
-            "test_mail": "n.d.",
-            "dns": "incluso",
-            "cron": "incluso",
-            "redirect_sottodomini": "n.d.",
-            "whois_privacy": "n.d.",
-            "file_manager": "Site Tools"
-          },
-          "sicurezza": {
-            "ssl": "Let's Encrypt gratuito (Wildcard su DNS SG)",
-            "http2_3": "n.d.",
-            "certificazioni": "n.d.",
-            "disaster_recovery": "Backup distribuiti in più località",
-            "isolamento": "Container di account isolati",
-            "waf": "Firewall intelligente aggiornato giornalmente",
-            "cms_patching": "Aggiornamenti automatici gestiti",
-            "antimalware": "Scansione giornaliera e rimozione gratuita",
-            "limita_ftp": "n.d.",
-            "ssh": "incluso (WP-CLI)",
-            "antiddos": "Protezione DDoS sempre attiva",
-            "blocco_bot_ai": "Protezione anti-bot basata su IA",
-            "backup": "Giornalieri automatici (fino a 30 giorni)"
-          },
-          "assistenza": {
-            "telefono": "n.d.",
-            "email": "incluso",
-            "ticket": "Chat dal vivo e ticket 24/7",
-            "guide": "Knowledge Base (1.800+ risorse)"
-          },
-          "extra": "Google Cloud Platform, Uptime 99,9%, Migrazione gratuita. Circa 400.000 visite/mese, Staging + Git, DNS privata, White Label"
         }
       ]
     },
@@ -1661,7 +1396,7 @@
           "costo": {
             "offerta": 1.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 142.2,
+            "regime": 3.95,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
@@ -1747,7 +1482,7 @@
           "costo": {
             "offerta": 2.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 286.2,
+            "regime": 7.95,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
@@ -1833,7 +1568,7 @@
           "costo": {
             "offerta": 5.95,
             "durata_offerta": "36 mesi (12 mesi a tariffa superiore)",
-            "regime": 574.2,
+            "regime": 15.95,
             "fatturazione": "Annuale / Triennale",
             "obbligo": "12 o 36 mesi"
           },
